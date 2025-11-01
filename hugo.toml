@@ -1,0 +1,4 @@
+baseURL = 'https://hanship0530.github.io'
+languageCode = 'ko-kr'
+title = 'Tech Blog'
+theme = 'stack'
